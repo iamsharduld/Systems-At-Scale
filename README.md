@@ -43,6 +43,7 @@ For questions or feedback, please [open an issue](https://github.com/iamsharduld
 
 - [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability)
 - [System Design Primer](https://github.com/donnemartin/system-design-primer)
+- [Frontend System Design Interview Blueprint](https://frontendatlas.com/guides/system-design-blueprint)
 - [The Architecture of Open Source Applications](http://aosabook.org/en/index.html)
 
 Happy learning!
